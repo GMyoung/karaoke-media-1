@@ -40,3 +40,7 @@ For a master-only update, add `--reuse-audio-version native-audio-v1` with a fre
 Keep versioned URLs stable and retain accepted masters and previous versions in local/Git history. Account for the complete `public/` directory before each release; move future additions to another same-origin satellite before reaching the cap. Media delivery remains subject to GitHub Pages and venue connectivity, so this layout does not guarantee uninterrupted playback under every network condition.
 
 Update the existing karaoke tool record and `E:\CodeX\tool-records\index.json` when URLs, commands, publishing configuration, credentials or asset workflows change. Record the satellite URL, repository and production source locations without credential values. All music and video rights belong to their respective creators.
+
+## Earrings • 2026-12-16
+
+The six mixes and alternate audio masters for Earrings are under public/media/native-audio-v3/. The video renditions, fallback and two M4A sources live in the main site's published catalog. The original video and production notes stay in the private working folder. This release adds 18,788,908 bytes, bringing the media artifact to 985,506,644 bytes. Budget future releases against the remaining space or add a new volume. Keep all existing media URLs immutable.
